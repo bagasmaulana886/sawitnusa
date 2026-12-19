@@ -4,6 +4,11 @@ use Illuminate\Http\Request;
 
 $url = $_SERVER['DATABASE_URL_UNPOOLED'] ?? $_ENV['DATABASE_URL_UNPOOLED'] ?? getenv('DATABASE_URL_UNPOOLED');
 if ($url) {
+    // Supply the Neon endpoint to libpq builds without SNI support.
+    $endpoint = explode('.', parse_url($url, PHP_URL_HOST))[0];
+    if (preg_match('/^ep-[a-z0-9-]+$/', $endpoint)) {
+        putenv('PGOPTIONS=endpoint='.$endpoint);
+    }
     $_SERVER['DB_URL'] = $_ENV['DB_URL'] = $url;
 }
 
