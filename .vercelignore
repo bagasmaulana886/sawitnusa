@@ -1,0 +1,11 @@
+/node_modules
+/vendor
+/.env*
+/storage/logs
+/database/*.sqlite*
+/tests
+/package.json
+/vite.config.js
+/.github
+/public/index.php
+/public/.htaccess
