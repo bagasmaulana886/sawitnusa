@@ -6,4 +6,4 @@
 <h2>Ruang kerja kebun</h2>
 <p>Login dan pendaftaran akan dibuka setelah database online terhubung. Kamu bisa mencoba alur panen dengan data simulasi.</p><br>
 <a class="btn primary" style="color:white" href="https://porto-bagas-delta.vercel.app/sawitnusa.html">Buka prototipe</a>
-<br><br><a href="https://github.com/bagasmaulana886/sawitnusa">Kode Laravel di GitHub ↗</a></form></div></html>
+<br><br><a href="https://github.com/bagasmaulana886/sawitnusa">Kode Laravel di GitHub</a></form></div></html>
