@@ -30,16 +30,4 @@ $_SERVER['SERVER_PORT'] = 443;
 require __DIR__.'/../vendor/autoload.php';
 $app = require __DIR__.'/../bootstrap/app.php';
 $app->useStoragePath('/tmp');
-$app->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap();
-if (!Illuminate\Support\Facades\Schema::hasTable('duties')) {
-    Illuminate\Support\Facades\DB::transaction(function () {
-        Illuminate\Support\Facades\DB::select('select pg_advisory_xact_lock(125901)');
-        if (!Illuminate\Support\Facades\Schema::hasTable('duties')) {
-            $result = Illuminate\Support\Facades\Artisan::call('migrate', ['--force' => true]);
-            if ($result !== 0) {
-                throw new RuntimeException('Database initialization failed');
-            }
-        }
-    });
-}
 $app->handleRequest(Request::capture());

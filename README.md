@@ -15,6 +15,6 @@ php artisan migrate
 php artisan serve
 ```
 
-Gunakan direktori public sebagai document root. Pada Vercel gunakan PostgreSQL, APP_KEY khusus produksi, DB_CONNECTION=pgsql, DB_URL, DB_SSLMODE=require, SESSION_DRIVER=database, CACHE_STORE=database, SESSION_SECURE_COOKIE=true dan APP_DEBUG=false. Jalankan migrasi sebelum menerima pendaftaran.
+Gunakan direktori public sebagai document root. Pada Vercel gunakan PostgreSQL, APP_KEY khusus produksi, DB_CONNECTION=pgsql, DATABASE_URL_UNPOOLED dari integrasi Neon, DB_SSLMODE=require, SESSION_DRIVER=database, CACHE_STORE=database, SESSION_SECURE_COOKIE=true dan APP_DEBUG=false. Jalankan migrasi sebelum menerima pendaftaran.
 
 Catatan panen, tiket, keanggotaan, tugas, dan CSV memakai database. Referensi blok, berat rata-rata janjang, kendaraan, peta, cuaca dan audit merupakan contoh. Tonase adalah estimasi buah matang, dengan brondolan dicatat terpisah. Waktu pencatatan mengikuti WIB.
