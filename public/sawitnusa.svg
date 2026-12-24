@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="SawitNusa">
+  <rect width="64" height="64" rx="17" fill="#ECD5A5"/>
+  <g fill="#172D41">
+    <path d="M32 31C24 22 14 23 6 30c3-9 11-14 21-10-4-5-9-6-15-5 7-6 15-4 18 2-1-4 0-8 2-11 3 4 3 8 2 11 4-7 13-8 19-2-6-1-11 0-16 5 10-4 19 1 21 10-9-7-18-8-26 1Z"/>
+    <path d="M26 28c-9-2-16 5-16 15 5-8 11-8 16-15Zm12 0c9-2 16 5 16 15-5-8-11-8-16-15Z"/>
+    <path d="M29 45h6l2 11H26z"/>
+  </g>
+  <g fill="#A95122"><circle cx="26" cy="36" r="4.6"/><circle cx="38" cy="36" r="4.6"/><circle cx="32" cy="45" r="4.6" stroke="#ECD5A5" stroke-width="1.6"/></g>
+</svg>

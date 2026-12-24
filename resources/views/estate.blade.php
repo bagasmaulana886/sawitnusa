@@ -3,6 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SawitNusa · ${estateName}</title>
+<link rel="icon" type="image/svg+xml" href="/sawitnusa.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/app.css">
 <meta name="csrf-token" content="{{ csrf_token() }}">
@@ -130,10 +131,10 @@ function render(){
 
  const [route,index]=location.hash.slice(1).split("/");
  const id=Object.hasOwn(pages,route)?route:"home";
- document.getElementById("side").innerHTML=`<a class="logo" href="#home"><i>✳</i><span>SawitNusa<small>AGRI-OS · PALM ANALYTICS</small></span></a><div class="unit"><small>UNIT KEBUN AKTIF</small><br>${estateName}<br>${memberName}</div>${links(Object.keys(pages).slice(0,9),id)}<div style="margin-top:auto"></div><a href="https://porto-bagas-delta.vercel.app/#karya">Portofolio Bagas</a>`;
+ document.getElementById("side").innerHTML=`<a class="logo" href="#home"><img src="/sawitnusa.svg" alt="" width="36" height="36" style="flex:none"><span>SawitNusa<small>AGRI-OS · PALM ANALYTICS</small></span></a><div class="unit"><small>UNIT KEBUN AKTIF</small><br>${estateName}<br>${memberName}</div>${links(Object.keys(pages).slice(0,9),id)}<div style="margin-top:auto"></div><a href="https://porto-bagas-delta.vercel.app/#karya">Portofolio Bagas</a>`;
  document.getElementById("bottom").innerHTML=links(["home","input","fleet","profile","more"],id).replace("Ringkasan Kebun","Beranda").replace("Input Panen TBS","Input Panen").replace("Armada & PKS","Armada").replace("Profil Mandor","Profil");
  const heading=id==="home"?'<span class="desktop">Monitoring Operasional Perkebunan</span><span class="mobile">Halo, '+memberName+'</span>':'<a href="#home">← '+pages[id]+'</a>';
- app.innerHTML=`<header class="${id}"><div><h1>${heading}</h1><p>${estateName} · ${today}</p></div>${id==="home"?'<div class="desktop">'+action("reports","Ekspor laporan")+" "+action("input","+ Catat Panen TBS","primary")+'</div>':""}</header>${screen(id,index)}<footer class="row">Blok, armada, cuaca dan audit memakai data contoh.<form method="post" action="/logout">@csrf <button>Keluar</button></form><a href="https://porto-bagas-delta.vercel.app/#karya">Kembali ke portofolio</a></footer>`;
+ app.innerHTML=`<header class="${id}"><div><div class="mobile" style="margin-bottom:12px"><a href="#home" style="display:inline-flex;align-items:center;gap:9px;font-weight:800"><img src="/sawitnusa.svg" alt="" width="36" height="36" style="flex:none">SawitNusa</a></div><h1>${heading}</h1><p>${estateName} · ${today}</p></div>${id==="home"?'<div class="desktop">'+action("reports","Ekspor laporan")+" "+action("input","+ Catat Panen TBS","primary")+'</div>':""}</header>${screen(id,index)}<footer class="row">Blok, armada, cuaca dan audit memakai data contoh.<form method="post" action="/logout">@csrf <button>Keluar</button></form><a href="https://porto-bagas-delta.vercel.app/#karya">Kembali ke portofolio</a></footer>`;
  if(id==="input")bindForm();
  if(id==="reports")document.getElementById("csv").onclick=download;
  if(id==="map")document.getElementById("search").oninput=e=>{

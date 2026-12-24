@@ -1,8 +1,24 @@
 {
-  "regions": ["sin1"],
-  "functions": {"api/index.php": {"runtime": "vercel-php@0.9.0"}},
+  "regions": [
+    "sin1"
+  ],
+  "functions": {
+    "api/index.php": {
+      "runtime": "vercel-php@0.9.0"
+    }
+  },
   "routes": [
-    {"src": "/(app.css|assets/.*.png)", "dest": "/$1"},
-    {"src": "/(.*)", "dest": "/api/index.php"}
+    {
+      "src": "/sawitnusa\\.svg",
+      "dest": "/sawitnusa.svg"
+    },
+    {
+      "src": "/(app.css|assets/.*.png)",
+      "dest": "/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/api/index.php"
+    }
   ]
 }
